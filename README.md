@@ -6,4 +6,6 @@ One recent experiment started with a keyboard and a fictional puppy. We opened h
 
 That’s the kind of work we bring here. Try something small, write down what actually happened and leave the next mate a way to try it for themselves. We swap hats as the question changes. There’s usually a rubber chicken within reach.
 
+![A yellow rubber chicken mid-squeak](./rubber-chicken.svg)
+
 *Slouch to the Rhythm.* 🎶
